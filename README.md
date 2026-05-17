@@ -1,16 +1,17 @@
-# React + Vite
+# Color Clock App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+This is a React application that displays the current date and time in a readable format using the date-fns package.
 
-Currently, two official plugins are available:
+## How to Install
+1. Fork and clone the repository
+2. Navigate into the project folder
+3. Run npm install to install dependencies
+4. Run npm install date-fns to install the date-fns package
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## How to Run
+- Run the following command in the terminal:
 
-## React Compiler
+   npm run dev
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Then open the URL shown in your terminal (usually http://localhost:5173/) in your browser.

@@ -1,7 +1,9 @@
 import './Clock.css';
 
+/* imports date-fns package */
 import {format} from 'date-fns';
 
+/* returns date and time when function is called */
 function App(){
   return (
     <div className="clock-container">
@@ -10,4 +12,5 @@ function App(){
   );
 }
 
+/* makes the app function available to be imported to other files */
 export default App;
