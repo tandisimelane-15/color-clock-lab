@@ -1,0 +1,14 @@
+.clock-container {
+    background-color: #1a1a2e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 12px;
+}
+
+.clock-time {
+    color: #00ff99;
+    font-size: 48px;
+    font-family: monospace;
+}
